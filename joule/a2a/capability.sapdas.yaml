@@ -1,0 +1,14 @@
+schema_version: 3.27.0
+
+metadata:
+  display_name: Content Summarizer
+  namespace: com.sap.content-summarizer
+  name: content_summarizer
+  version: 1.0.0
+  description: >-
+    An AI agent that summarizes content from YouTube videos, web pages,
+    documents (PDF, Word, Excel, PowerPoint), and video/audio files.
+
+system_aliases:
+  CONTENT_SUMMARIZER:
+    destination: CONTENT_SUMMARIZER

@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+.env.local
+.env.*.local
+*.env
+app/.env
+app/.env.*
+app/.env.local
+app/.env.*.local
+
+.idea/
+app/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+
+# Whisper model cache
+whisper_models/
+
+# Temporary files
+tmp/
+*.tmp
